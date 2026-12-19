@@ -71,4 +71,4 @@ function finishGame(title,description,xp,words){award(xp,words);$('#gameMount').
 $$('[data-chat]').forEach(b=>b.addEventListener('click',()=>{const correct=b.dataset.chat.startsWith('Vorrei');$('#chatFeedback').textContent=correct?'Perfetto! Você pediu um cappuccino educadamente. +10 XP ☕':'Boa tentativa! Para pedir algo, use “Vorrei…” (Eu gostaria de…).';$('#chatFeedback').style.color=correct?'#269b62':'#d16a6a';if(correct&&!state.completed.includes('chat')){state.completed.push('chat');award(10,1);$$('[data-chat]').forEach(x=>x.disabled=true);}}));
 $$('[data-lesson="greetings"]').forEach(b=>b.addEventListener('click',()=>startGame('quiz')));
 $$('[data-locked]').forEach(b=>b.addEventListener('click',()=>{b.textContent='Chegando em breve!';setTimeout(()=>b.textContent='Em breve',1400);}));
-renderStats();
+renderStats();renderMissedWords();
