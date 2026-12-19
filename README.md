@@ -6,7 +6,9 @@ Uma plataforma independente de aprendizado de idiomas com visual cartoon, ativid
 
 - Interface responsiva para celular e computador.
 - Navegação: Início, Aprender, Minigames, Conversação e Meu progresso.
-- Quiz de vocabulário italiano-português.
+- Curso A1 com cinco aulas guiadas: saudações, café, cidade, rotina e frases essenciais.
+- Explicações em português, pronúncia aproximada, áudio em italiano quando suportado pelo navegador e exemplos traduzidos.
+- Exercícios com correção, XP e revisão de erros.
 - Jogo de combinação de palavras e significados.
 - Desafio para organizar uma frase em italiano.
 - Diálogo guiado em uma cafeteria.
