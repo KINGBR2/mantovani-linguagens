@@ -41,7 +41,7 @@ function renderMissedWords(){
  const host=$('#missedWordsList');if(!host)return;
  const list=state.missedWords||[];
  host.innerHTML=list.length?list.map((x,i)=>'<article class="missed-word"><div><b>'+x.word+'</b><span>'+x.translation+'</span><small>Erros: '+x.misses+'</small><p>💡 '+x.tip+'</p></div><button class="small-outline" data-forgot="'+i+'">Já memorizei</button></article>').join(''):'<p class="lead">Nenhuma palavra difícil por enquanto. Continue praticando! 🌟</p>';
- $('[data-forgot]',host).forEach(b=>b.addEventListener('click',()=>{state.missedWords.splice(Number(b.dataset.forgot),1);save();renderMissedWords();}));
+ $$('[data-forgot]',host).forEach(b=>b.addEventListener('click',()=>{state.missedWords.splice(Number(b.dataset.forgot),1);save();renderMissedWords();}));
 }
 function startGame(type){game={type,index:0,score:0,selected:[],matched:[]};showPage('game-screen');$('#crumb').textContent='Minigame';if(type==='match')renderMatch();if(type==='quiz')renderQuiz();if(type==='order')renderOrder();}
 function gameHeader(title,sub){return '<div class="game-panel"><div class="eyebrow">MINIGAME · ITALIANO</div><h2>'+title+'</h2><p>'+sub+'</p><div class="question-count" id="gameCount"></div><div id="gameContent"></div></div>';}
@@ -70,7 +70,7 @@ function renderOrder(){
 }
 function finishGame(title,description,xp,words){award(xp,words);$('#gameMount').innerHTML='<div class="game-panel" style="text-align:center;padding:38px 24px"><div style="font-size:54px">🎉</div><div class="eyebrow" style="margin-top:12px">DESAFIO CONCLUÍDO</div><h2>'+title+'</h2><p>'+description+'</p><div class="question-word" style="color:var(--purple)">+'+xp+' XP</div><button class="next-btn" id="finishBack">Continuar aprendendo →</button></div>';$('#finishBack').addEventListener('click',()=>showPage('games'));}
 $$('[data-chat]').forEach(b=>b.addEventListener('click',()=>{const correct=b.dataset.chat.startsWith('Vorrei');$('#chatFeedback').textContent=correct?'Perfetto! Você pediu um cappuccino educadamente. +10 XP ☕':'Boa tentativa! Para pedir algo, use “Vorrei…” (Eu gostaria de…).';$('#chatFeedback').style.color=correct?'#269b62':'#d16a6a';if(correct&&!state.completed.includes('chat')){state.completed.push('chat');award(10,1);$$('[data-chat]').forEach(x=>x.disabled=true);}}));
-$('[data-lesson]').forEach(b=>b.addEventListener('click',()=>openLesson(b.dataset.lesson)));
+$$('[data-lesson]').forEach(b=>b.addEventListener('click',()=>openLesson(b.dataset.lesson)));
 $$('[data-locked]').forEach(b=>b.addEventListener('click',()=>{b.textContent='Chegando em breve!';setTimeout(()=>b.textContent='Em breve',1400);}));
 renderStats();renderMissedWords();
 
