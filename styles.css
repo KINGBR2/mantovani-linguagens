@@ -9,3 +9,28 @@
 .missed-word small{color:var(--muted,#777)}
 .missed-word p{margin:3px 0 0;line-height:1.5}
 @media(max-width:600px){.missed-word{align-items:flex-start;flex-direction:column}.missed-word .small-outline{align-self:flex-start}}
+
+/* Tema preto e dourado + aulas */
+:root{--ink:#f3eee2;--muted:#aaa18e;--purple:#d7ad55;--purple-dark:#b98c35;--line:#393329;--bg:#100f0d;--white:#191713;--shadow:0 14px 38px rgba(0,0,0,.32)}
+body{background:#100f0d;color:#f3eee2}.sidebar,.chat-card,.lesson-card,.path-item,.progress-overview,.achievement,.game-panel,.missed-word{background:#191713;border-color:#393329;color:#f3eee2}
+.brand,.breadcrumb b,.nav-item,.chat-options button,.answer-btn,.match-card,.word-chip{color:#f3eee2}.brand-mark,.round-play,.small-primary,.next-btn{background:#c49a48;color:#17130b}
+.brand-name small,.eyebrow,.welcome-row h1 span,.page-intro h1 span,.nav-item.active,.nav-item:hover,.text-button,.back-button,.missed-word b{color:#d7ad55}
+.nav-item.active,.nav-item:hover{background:#2b2519}.daily-card,.xp-pill{background:#2a2317;border-color:#514127;color:#e4c47c}
+.hero-art{background:#2b2418}.speech,.stat-icon{background:#1c1913;color:#e0bd72}.stat-card.purple,.stat-card.orange,.stat-card.green,.game-pink,.game-blue,.game-yellow{background:#242017;color:#f2e8d4}
+.stat-card small,.game-card small,.lesson-info p,.path-item p,.chat-header small,.chat-bubble small{color:#b6ad9b}
+.lesson-illustration,.chat-avatar,.path-number{background:#302718;color:#e1bd70}.progress-track{background:#393329}.progress-track i{background:#d7ad55}
+.chat-bubble.other{background:#302718;color:#f3eee2}.chat-options button,.answer-btn,.match-card,.word-chip{background:#211e18;border-color:#393329}
+.answer-btn.correct,.match-card.correct{background:#203126;border-color:#6db58a}.answer-btn.wrong{background:#3b2422;border-color:#c87970}
+.achievement.unlocked{background:#292317;border-color:#8c6b32}.footer{color:#8e8779}.footer span{color:#d7ad55}
+.presenter-card{display:flex;align-items:center;gap:18px;padding:20px;margin:0 0 25px;border:1px solid #59472a;border-radius:20px;background:linear-gradient(120deg,#211b12,#171511)}
+.presenter-avatar{width:86px;height:86px;flex:0 0 86px;border-radius:24px;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#66502b,#302416 70%);font-size:45px;position:relative;border:1px solid #8b6b37}
+.presenter-avatar span{position:absolute;right:8px;top:4px;color:#e3c276;font-size:18px}.presenter-card h2{margin:0 0 5px;font-size:19px;color:#f1d18b}.presenter-card p{margin:0;color:#d0c5b0;font-size:12px;line-height:1.6}
+.course-lessons{display:grid;gap:10px}.lesson-player{margin:20px 0;padding:22px;border:1px solid #6d552d;border-radius:20px;background:#1b1812}.lesson-player[hidden]{display:none}
+.lesson-player-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.lesson-player-head h2{margin:2px 0;color:#f0d18d}.lesson-player-head p,.lesson-explain{font-size:12px;color:#bcb19d;line-height:1.7}
+.lesson-section-label{font-size:10px;letter-spacing:1.5px;color:#d7ad55;font-weight:900;margin:18px 0 9px}.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.vocab-card{display:flex;justify-content:space-between;gap:10px;padding:14px;border:1px solid #403729;border-radius:14px;background:#211e18}
+.vocab-card b,.vocab-card span,.vocab-card small{display:block}.vocab-card b{font-size:16px;color:#f1d18b}.vocab-card span{font-size:12px;margin:3px 0}.vocab-card small{font-size:10px;color:#b9a98c}.vocab-card p{font-size:10px;color:#c2b69f;line-height:1.5;margin:8px 0 0}
+.audio-btn{border:1px solid #715a30;background:#302719;color:#f1d18b;border-radius:11px;min-width:40px;height:40px;cursor:pointer;align-self:flex-start}
+.example-phrase{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px;background:#2a2317;border:1px solid #59472a;border-radius:14px;color:#f3dfb8}.translation-line{font-size:13px;color:#d5c8ae}
+.lesson-question{text-align:center;margin:20px 0;color:#f2dfbb}.lesson-answers{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.lesson-complete{text-align:center;padding:22px}.lesson-complete>div{font-size:45px}.lesson-complete h3{color:#f1d18b}
+@media(max-width:600px){.presenter-card{align-items:flex-start;padding:14px;gap:12px}.presenter-avatar{width:65px;height:65px;flex-basis:65px;font-size:35px}.vocab-grid{grid-template-columns:1fr}.lesson-player{padding:15px}.lesson-answers{grid-template-columns:1fr}}
