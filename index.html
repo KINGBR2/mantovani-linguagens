@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6558e8">
+  <meta name="description" content="Aprenda italiano brincando com minigames, desafios e conversas do dia a dia.">
+  <title>Mantovani Linguagens — Aprender pode ser divertido!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Mantovani Linguagens início">
+        <span class="brand-mark">M<span>!</span></span>
+        <span class="brand-name">mantovani<small>LINGUAGENS</small></span>
+      </a>
+      <div class="language-chip"><span class="italy-flag"><i></i></span><span><b>Italiano</b><small>Seu idioma atual</small></span><span class="chevron">⌄</span></div>
+      <nav class="main-nav" aria-label="Menu principal">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Início</button>
+        <button class="nav-item" data-page="learn"><span>✦</span> Aprender</button>
+        <button class="nav-item" data-page="games"><span>▦</span> Minigames</button>
+        <button class="nav-item" data-page="conversation"><span>☏</span> Conversação</button>
+        <button class="nav-item" data-page="progress"><span>▥</span> Meu progresso</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="daily-card"><span class="daily-icon">🌈</span><b>Um pouquinho todo dia!</b><p>Praticar sempre é o segredo para aprender.</p><div class="streak"><span>🔥</span> <b id="streakCount">0</b> dias de sequência</div></div><div class="profile"><div class="avatar">M</div><span><b>Meu espaço</b><small>Aprendiz de idiomas</small></span><span class="dots">•••</span></div></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><button class="mobile-brand" id="mobileMenu" aria-label="Abrir menu">☰</button><div class="breadcrumb">Meu aprendizado <span>/</span> <b id="crumb">Início</b></div><div class="top-actions"><div class="xp-pill">⭐ <b id="xpTop">0</b> XP</div><button class="icon-button" aria-label="Notificações">♧</button></div></header>
+      <section id="page-home" class="page active">
+        <div class="welcome-row"><div><div class="eyebrow">CIAO! BENVENUTO 👋</div><h1>Aprender pode ser <span>divertido!</span></h1><p class="lead">Pequenos passos, novas palavras e muitas descobertas. Vamos nessa?</p></div><div class="hero-art" aria-hidden="true"><div class="sun">☀️</div><div class="speech">Ciao!<br><small>Olá!</small></div><div class="italy-blob">🍕</div><div class="plant">🌿</div></div></div>
+        <div class="stats-row"><article class="stat-card purple"><span class="stat-icon">⭐</span><div><small>Seus pontos</small><b id="xpStat">0 XP</b></div><span class="stat-decoration">✦</span></article><article class="stat-card orange"><span class="stat-icon">🎯</span><div><small>Atividades concluídas</small><b id="doneStat">0</b></div><span class="stat-decoration">✦</span></article><article class="stat-card green"><span class="stat-icon">📚</span><div><small>Palavras praticadas</small><b id="wordsStat">0</b></div><span class="stat-decoration">✦</span></article></div>
+        <div class="section-heading"><div><div class="eyebrow">CONTINUE DE ONDE PAROU</div><h2>Sua próxima aventura</h2></div><button class="text-button" data-go="learn">Ver trilha completa →</button></div>
+        <article class="lesson-card"><div class="lesson-illustration">☕<span>✦</span></div><div class="lesson-info"><span class="tag">LIÇÃO 01 · INICIANTE</span><h3>Um café, por favor!</h3><p>Aprenda a cumprimentar e pedir algo em uma cafeteria italiana.</p><div class="lesson-progress"><div><span>Comece agora</span><b>5 min</b></div><div class="progress-track"><i style="width:0%" id="lessonBar"></i></div></div></div><button class="round-play" data-go="learn" aria-label="Começar lição">▶</button></article>
+        <div class="section-heading games-heading"><div><div class="eyebrow">APRENDER JOGANDO</div><h2>Escolha uma brincadeira</h2></div><button class="text-button" data-go="games">Todos os minigames →</button></div>
+        <div class="game-grid"><button class="game-card game-pink" data-game="match"><span class="game-emoji">🧩</span><b>Combinações</b><small>Junte palavra e significado</small><span class="game-arrow">↗</span></button><button class="game-card game-blue" data-game="quiz"><span class="game-emoji">💡</span><b>Quiz relâmpago</b><small>Teste o que você aprendeu</small><span class="game-arrow">↗</span></button><button class="game-card game-yellow" data-game="order"><span class="game-emoji">🔤</span><b>Frase embaralhada</b><small>Coloque tudo em ordem</small><span class="game-arrow">↗</span></button></div>
+      </section>
+      <section id="page-learn" class="page"><div class="page-intro"><div class="eyebrow">SUA TRILHA DE APRENDIZADO</div><h1>Vamos aprender <span>italiano?</span></h1><p class="lead">Comece pelo básico e avance no seu ritmo. Cada lição traz palavras e frases que você pode usar de verdade.</p></div><div class="path-list"><article class="path-item current"><div class="path-number">01</div><div><span class="tag">INICIANTE · 5 MIN</span><h3>Primeiros encontros</h3><p>Saudações, apresentações e gentilezas.</p><span class="path-words">Ciao · Buongiorno · Grazie</span></div><button class="small-primary" data-lesson="greetings">Começar</button></article><article class="path-item"><div class="path-number">02</div><div><span class="tag">INICIANTE · 7 MIN</span><h3>No café</h3><p>Peça bebidas e comidas com educação.</p><span class="path-words">Un caffè · Per favore · Il conto</span><button class="small-outline" data-locked="true">Em breve</button></div></article><article class="path-item"><div class="path-number">03</div><div><span class="tag">INICIANTE · 8 MIN</span><h3>Conhecendo a cidade</h3><p>Aprenda a perguntar onde ficam os lugares.</p><span class="path-words">Dov'è? · A destra · La piazza</span><button class="small-outline" data-locked="true">Em breve</button></div></article></div></section>
+      <section id="page-games" class="page"><div class="page-intro"><div class="eyebrow">PAUSA PARA BRINCAR</div><h1>Hora dos <span>minigames!</span></h1><p class="lead">Treine sem perceber: cada jogo ajuda a guardar novas palavras.</p></div><div class="all-games"><button class="game-card game-pink" data-game="match"><span class="game-emoji">🧩</span><b>Combinações</b><small>Encontre os pares corretos</small><span class="game-arrow">Jogar →</span></button><button class="game-card game-blue" data-game="quiz"><span class="game-emoji">💡</span><b>Quiz relâmpago</b><small>Responda e some pontos</small><span class="game-arrow">Jogar →</span></button><button class="game-card game-yellow" data-game="order"><span class="game-emoji">🔤</span><b>Frase embaralhada</b><small>Monte uma frase em italiano</small><span class="game-arrow">Jogar →</span></button></div></section>
+      <section id="page-conversation" class="page"><div class="page-intro"><div class="eyebrow">FALAR TAMBÉM É APRENDER</div><h1>Vamos <span>conversar?</span></h1><p class="lead">Pratique uma situação comum. Leia a fala e escolha uma resposta em italiano.</p></div><div class="chat-card"><div class="chat-header"><div class="chat-avatar">☕</div><div><b>Uma pausa no café</b><small>Diálogo guiado · Iniciante</small></div><span class="online-dot">●</span></div><div class="chat-body"><div class="chat-bubble other">Buongiorno! Cosa desidera?<small>Bom dia! O que deseja?</small></div><div class="chat-prompt">Como você pediria um cappuccino, por favor?</div><div class="chat-options"><button data-chat="Vorrei un cappuccino, per favore.">Vorrei un cappuccino, per favore.</button><button data-chat="Arrivederci e buona notte.">Arrivederci e buona notte.</button><button data-chat="Mi chiamo Luca.">Mi chiamo Luca.</button></div><div id="chatFeedback" class="feedback" aria-live="polite"></div></div></div></section>
+      <section id="page-progress" class="page"><div class="page-intro"><div class="eyebrow">OLHA SÓ O QUE VOCÊ JÁ FEZ!</div><h1>Seu <span>progresso</span></h1><p class="lead">Cada atividade conta. Continue praticando e veja sua evolução.</p></div><div class="progress-overview"><div class="big-progress"><span>⭐</span><b id="xpBig">0</b><small>pontos de experiência</small></div><div class="progress-details"><div><span>Atividades concluídas</span><b id="doneBig">0</b></div><div><span>Palavras praticadas</span><b id="wordsBig">0</b></div><div><span>Sequência atual</span><b id="streakBig">0 dias</b></div></div></div><div class="section-heading"><div><div class="eyebrow">CONQUISTAS</div><h2>Suas primeiras medalhas</h2></div></div><div class="achievement-grid"><div class="achievement" id="ach-first"><span>🌱</span><b>Primeiro passo</b><small>Conclua uma atividade</small></div><div class="achievement" id="ach-five"><span>🧠</span><b>Mente curiosa</b><small>Pratique 5 palavras</small></div><div class="achievement" id="ach-xp"><span>⭐</span><b>Brilhando!</b><small>Ganhe 50 XP</small></div></div></section>
+      <section id="game-screen" class="page"><button class="back-button" id="backGames">← Voltar</button><div id="gameMount"></div></section>
+      <footer class="footer">Feito para aprender com leveza <span>✦</span> Mantovani Linguagens</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
